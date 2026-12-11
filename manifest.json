@@ -1,0 +1,19 @@
+{
+  "name": "FORGE TRAINING",
+  "short_name": "FORGE",
+  "description": "Séances guidées adaptées à ton niveau.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0b1420",
+  "theme_color": "#0b1420",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
